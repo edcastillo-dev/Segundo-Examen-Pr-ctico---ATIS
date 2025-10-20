@@ -1,0 +1,12 @@
+com\mycompany\reservas_aulas_itca\Reservas_aulas_itca.class
+com\mycompany\reservas_aulas_itca\GestorReservas.class
+com\mycompany\reservas_aulas_itca\TipoEvento.class
+com\mycompany\reservas_aulas_itca\GestorAulas.class
+com\mycompany\reservas_aulas_itca\Validable.class
+com\mycompany\reservas_aulas_itca\ReservaPractica.class
+com\mycompany\reservas_aulas_itca\ExcepcionValidacion.class
+com\mycompany\reservas_aulas_itca\Aula.class
+com\mycompany\reservas_aulas_itca\TipoAula.class
+com\mycompany\reservas_aulas_itca\Reserva.class
+com\mycompany\reservas_aulas_itca\ReservaEvento.class
+com\mycompany\reservas_aulas_itca\ReservaClase.class
